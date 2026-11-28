@@ -1,1 +1,20 @@
-{}
+{
+  "cSpell.words": [
+    "cweill",
+    "goenv",
+    "goenvrc",
+    "goimports",
+    "GOPATH",
+    "gopkgs",
+    "gopls",
+    "goskills",
+    "gotests",
+    "honnef",
+    "mgechev",
+    "ramya",
+    "smallnest",
+    "staticcheck",
+    "syndbg",
+    "uudashr"
+  ]
+}
