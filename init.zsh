@@ -1,4 +1,5 @@
 # shellcheck shell=bash
+# Summary: Installs Go through goenv, links ~/.goenvrc, and installs Go tools such as staticcheck and goimports.
 ######################################################################
 #<
 #
