@@ -17,7 +17,7 @@
 
 ## Summary
 
-TODO: Add a short summary of this module.
+Installs Go through goenv, links ~/.goenvrc, and installs Go tools such as staticcheck and goimports.
 
 ## Contributing
 
